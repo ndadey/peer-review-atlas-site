@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "programs.html",
+    "href": "programs.html",
+    "title": "Program progression",
+    "section": "",
+    "text": "One row per critical element and one column per review of the program, oldest first. A dashed line marks where the State replaced its tests, so findings before it were superseded rather than resolved. Pick an element (or use ↑ ↓) to read its history from letter to letter on the right, including the evidence the State cited each time. Pick a review’s column heading to see what that letter asked for and what changed since the one before.\n\nLoading the index…"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Critical Elements",
+    "section": "",
+    "text": "Index of 348 decision letters from 53 States (2016–2026). Pick a critical element on the left to see how ED and the peers judged it in every program review, then click a row to read ED’s request and the peers’ notes side by side. The search box and filters narrow every element at once. To see every element in every review at a glance, use Elements by State.\n\nLoading the index…"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Method and caveats",
+    "section": "",
+    "text": "The index covers 348 assessment peer review decision letters from the U.S. Department of Education (ED), 2016–2026, from 53 States. It began as a pilot of 16 of them: Missouri’s six letters, and one letter each from Illinois, Maine, Maryland, North Carolina, Ohio, Oklahoma, Pennsylvania, South Dakota, Tennessee and Texas, chosen to cover the formats and consortia in the corpus (PARCC, Smarter Balanced, NCSC, MSAA, DLM, WIDA, ELPA21, a locally selected high school test, and every determination from “Meets” to “Does not meet”). Each letter has up to three parts, and the index keeps them apart because they can disagree:\n\nED’s determination for each assessment reviewed (Meets, Substantially meets, Partially meets, Does not meet requirements).\nED’s list of additional evidence needed, by critical element, with the assessments each item applies to (“For the MAP GLA and EOC in R/LA and mathematics”).\nThe peer review notes: for each critical element, the evidence the State cited, the peers’ comments, and their summary statement (no additional evidence required, or additional evidence needed). The letters themselves say the peers’ recommendations may differ from ED’s."
+  },
+  {
+    "objectID": "about.html#what-is-in-the-index",
+    "href": "about.html#what-is-in-the-index",
+    "title": "Method and caveats",
+    "section": "",
+    "text": "The index covers 348 assessment peer review decision letters from the U.S. Department of Education (ED), 2016–2026, from 53 States. It began as a pilot of 16 of them: Missouri’s six letters, and one letter each from Illinois, Maine, Maryland, North Carolina, Ohio, Oklahoma, Pennsylvania, South Dakota, Tennessee and Texas, chosen to cover the formats and consortia in the corpus (PARCC, Smarter Balanced, NCSC, MSAA, DLM, WIDA, ELPA21, a locally selected high school test, and every determination from “Meets” to “Does not meet”). Each letter has up to three parts, and the index keeps them apart because they can disagree:\n\nED’s determination for each assessment reviewed (Meets, Substantially meets, Partially meets, Does not meet requirements).\nED’s list of additional evidence needed, by critical element, with the assessments each item applies to (“For the MAP GLA and EOC in R/LA and mathematics”).\nThe peer review notes: for each critical element, the evidence the State cited, the peers’ comments, and their summary statement (no additional evidence required, or additional evidence needed). The letters themselves say the peers’ recommendations may differ from ED’s."
+  },
+  {
+    "objectID": "about.html#how-a-finding-is-labeled",
+    "href": "about.html#how-a-finding-is-labeled",
+    "title": "Method and caveats",
+    "section": "How a finding is labeled",
+    "text": "How a finding is labeled\n\n\n\n\n\n\n\nLabel\nMeaning\n\n\n\n\nED required\nOn ED’s list of additional evidence needed\n\n\nED added\nOn ED’s list, though the peers required no additional evidence\n\n\nPeers only\nThe peers asked for evidence, but ED did not list it\n\n\nMet\nThe peers required no additional evidence, and ED did not list it\n\n\nSee consortium notes\nThe State’s notes only point to a consortium’s notes (DLM, WIDA) for this element\n\n\nNeeds check\nThe summary statement could not be read\n\n\nNot reviewed\nThe element was not part of this review (most resubmissions re-review only some elements)"
+  },
+  {
+    "objectID": "about.html#programs-and-test-changes",
+    "href": "about.html#programs-and-test-changes",
+    "title": "Method and caveats",
+    "section": "Programs and test changes",
+    "text": "Programs and test changes\nLetters are linked to a State’s assessment programs (for example, general R/LA and mathematics) through a hand-maintained table. Where the State replaced its tests, the next review is marked as a review of new tests; findings before it were superseded, not resolved."
+  },
+  {
+    "objectID": "about.html#known-limits",
+    "href": "about.html#known-limits",
+    "title": "Method and caveats",
+    "section": "Known limits",
+    "text": "Known limits\n\nPeer notes that cover several assessments. When one set of notes covers several programs, a finding is assigned to all of them unless its wording names one (for example, “the MAP science test in grade 5”). Some notes review the same element once per assessment (Texas, Tennessee); both judgments are kept, but each is assigned by its wording, not by the section it sits in.\nScope lines are matched by wording and test names. Each State’s test names (“TNReady”, “NCEXTEND1”) are listed by hand in the program table; a scope with no names and no subject applies to every program in the letter.\nElement titles changed over time. Titles come from the 2018 guidance; older letters number the same elements but sometimes title them differently (1.2 was “Coherent and Rigorous Academic Content Standards”).\nThe extraction is not perfect. It reads the text of each PDF. Every result links to the page of the letter it came from; check the letter before relying on a finding."
+  },
+  {
+    "objectID": "about.html#accuracy-check",
+    "href": "about.html#accuracy-check",
+    "title": "Method and caveats",
+    "section": "Accuracy check",
+    "text": "Accuracy check\nThese figures are from the 16 pilot letters only. The full set of 348 letters is still being checked: the State-by-State checks found parser errors that are being fixed, so a finding from a letter outside the pilot is more likely to be mislabeled or misplaced.\nIn the pilot, values read by hand from the letters’ text were compared with the parser’s output:\n\nthe number of ED items for each element in ten letters: 136 of 136 matched;\nthe determination for each program in all 16 letters: 41 of 41;\n70 peer summary statements, including a random three from each of the ten newer letters: 70 of 70. That random sample first turned up one error (a box marked “XXX_” read as unticked), which was fixed before this count.\n\nThese checks were made by Claude reading the letters, not yet by a second person (see How AI was used)."
+  },
+  {
+    "objectID": "about.html#how-ai-was-used",
+    "href": "about.html#how-ai-was-used",
+    "title": "Method and caveats",
+    "section": "How AI was used",
+    "text": "How AI was used\nClaude, an AI model made by Anthropic, did much of the work on this index, working with Nathan Dadey:\n\nThe code. Claude wrote most of the code that reads the letters and builds this site.\nThe reference tables. Claude read the letters to record which assessment programs each letter reviewed, the type of each review, and where a State replaced its tests. These tables decide where each finding appears.\nThe accuracy check. The values the parser was checked against (above) were read from the letters by Claude. Where this page says something was read or listed “by hand,” Claude did it, not the parser.\n\nAI did not write or summarize the findings. ED’s requests and the peers’ notes shown on every page are the letters’ own words, pulled out by rule-based code with no AI model involved, and each one links to the page of the letter it came from.\nNo person has yet re-read a sample of Claude’s work. A second reading is planned; until then, check the letter before relying on a finding."
+  },
+  {
+    "objectID": "about.html#whats-next",
+    "href": "about.html#whats-next",
+    "title": "Method and caveats",
+    "section": "What’s next",
+    "text": "What’s next\nA redesign of the site is planned. It will give each State, letter and critical element a page of its own, so the addresses of today’s pages will change and links to them may stop working. Some counts will also change as the check of the full set of letters (above) is finished. The version and its date are at the foot of every page."
+  },
+  {
+    "objectID": "about.html#items-flagged-for-a-person-to-check",
+    "href": "about.html#items-flagged-for-a-person-to-check",
+    "title": "Method and caveats",
+    "section": "Items flagged for a person to check",
+    "text": "Items flagged for a person to check\nLoading…"
+  },
+  {
+    "objectID": "map.html",
+    "href": "map.html",
+    "title": "Critical Elements by State",
+    "section": "",
+    "text": "Every critical element (rows) in every program review (columns), grouped by State, with each square colored by its finding. Pick one or more States to see only their reviews side by side, or narrow the reviews by assessment type and determination. Click a square to read the finding, an element to compare it across States, or a column to see one review. The search box and the legend dim everything that doesn’t match.\n\nLoading the index…"
+  }
+]
